@@ -1,0 +1,26 @@
+{
+ "adopted": true,
+ "params": {
+  "stop_mult": 3.5,
+  "target_r": 2.5,
+  "need_200": 1,
+  "need_rs": 0,
+  "no_chase": 1,
+  "shorts": 0
+ },
+ "reason": "walk-forward out-of-sample 0.081R/trade beat live -0.052R and was positive",
+ "at": "2026-09-29T17:48",
+ "stage2": {
+  "adopted": true,
+  "params": {
+   "market": 0,
+   "rs_top": 50,
+   "volume": 0,
+   "exit": "fixed",
+   "hold": 40,
+   "rank": "rs"
+  },
+  "reason": "stage-2 walk-forward 0.177R/trade beat the base rule's 0.151R out-of-sample",
+  "at": "2026-09-29T18:01"
+ }
+}

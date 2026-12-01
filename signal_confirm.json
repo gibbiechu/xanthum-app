@@ -1,0 +1,152 @@
+{
+  "HPE": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  },
+  "NTAP": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-14"
+  },
+  "RVTY": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-16"
+  },
+  "AUPH": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-17"
+  },
+  "SMTC": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-17"
+  },
+  "MRNA": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-22"
+  },
+  "MSTR": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-22"
+  },
+  "LTH": {
+    "direction": "SHORT",
+    "times": 1,
+    "last_seen": "2026-09-24"
+  },
+  "PANW": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-24"
+  },
+  "NBIS": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-24"
+  },
+  "CXW": {
+    "direction": "LONG",
+    "times": 2,
+    "last_seen": "2026-09-24"
+  },
+  "NEO": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-25"
+  },
+  "AKAM": {
+    "direction": "SHORT",
+    "times": 2,
+    "last_seen": "2026-09-28"
+  },
+  "XOM": {
+    "direction": "SHORT",
+    "times": 2,
+    "last_seen": "2026-09-28"
+  },
+  "FSLY": {
+    "direction": "SHORT",
+    "times": 2,
+    "last_seen": "2026-09-28"
+  },
+  "VIAV": {
+    "direction": "LONG",
+    "times": 2,
+    "last_seen": "2026-09-28"
+  },
+  "BP": {
+    "direction": "SHORT",
+    "times": 2,
+    "last_seen": "2026-09-28"
+  },
+  "MU": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-28"
+  },
+  "TGB": {
+    "direction": "LONG",
+    "times": 2,
+    "last_seen": "2026-10-01"
+  },
+  "PGEN": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-29"
+  },
+  "CAAP": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-29"
+  },
+  "0310.KL": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-30"
+  },
+  "0097.KL": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-30"
+  },
+  "4197.KL": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-30"
+  },
+  "5398.KL": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-09-30"
+  },
+  "FSM": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  },
+  "AVAH": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  },
+  "ROIV": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  },
+  "TENB": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  },
+  "KOD": {
+    "direction": "LONG",
+    "times": 1,
+    "last_seen": "2026-10-01"
+  }
+}

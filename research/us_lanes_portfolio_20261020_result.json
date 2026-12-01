@@ -1,0 +1,280 @@
+{
+ "OLD lanes (power, shock, leader dip)": {
+  "years": {
+   "2016": {
+    "trades": 185,
+    "win": 47.6,
+    "pnl": 1630,
+    "peak_cap": 42000,
+    "avg_cap": 13060,
+    "ret_on_peak": 3.9,
+    "spy_same_avg_cap": 1774
+   },
+   "2017": {
+    "trades": 245,
+    "win": 58.8,
+    "pnl": 4810,
+    "peak_cap": 36000,
+    "avg_cap": 22398,
+    "ret_on_peak": 13.4,
+    "spy_same_avg_cap": 4655
+   },
+   "2018": {
+    "trades": 412,
+    "win": 54.1,
+    "pnl": 2141,
+    "peak_cap": 46000,
+    "avg_cap": 29717,
+    "ret_on_peak": 4.7,
+    "spy_same_avg_cap": -1559
+   },
+   "2019": {
+    "trades": 349,
+    "win": 62.5,
+    "pnl": 8902,
+    "peak_cap": 48000,
+    "avg_cap": 28667,
+    "ret_on_peak": 18.5,
+    "spy_same_avg_cap": 8912
+   },
+   "2020": {
+    "trades": 503,
+    "win": 59.8,
+    "pnl": 21626,
+    "peak_cap": 55000,
+    "avg_cap": 39423,
+    "ret_on_peak": 39.3,
+    "spy_same_avg_cap": 6795
+   },
+   "2021": {
+    "trades": 469,
+    "win": 51.2,
+    "pnl": -171,
+    "peak_cap": 60000,
+    "avg_cap": 37389,
+    "ret_on_peak": -0.3,
+    "spy_same_avg_cap": 11406
+   },
+   "2022": {
+    "trades": 615,
+    "win": 47.5,
+    "pnl": -646,
+    "peak_cap": 60000,
+    "avg_cap": 43988,
+    "ret_on_peak": -1.1,
+    "spy_same_avg_cap": -8202
+   },
+   "2023": {
+    "trades": 504,
+    "win": 55.0,
+    "pnl": 11795,
+    "peak_cap": 60000,
+    "avg_cap": 41652,
+    "ret_on_peak": 19.7,
+    "spy_same_avg_cap": 11125
+   },
+   "2024": {
+    "trades": 504,
+    "win": 59.1,
+    "pnl": 20209,
+    "peak_cap": 60000,
+    "avg_cap": 41782,
+    "ret_on_peak": 33.7,
+    "spy_same_avg_cap": 10692
+   },
+   "2025": {
+    "trades": 547,
+    "win": 55.6,
+    "pnl": 16247,
+    "peak_cap": 60000,
+    "avg_cap": 44764,
+    "ret_on_peak": 27.1,
+    "spy_same_avg_cap": 8062
+   },
+   "2026": {
+    "trades": 461,
+    "win": 53.6,
+    "pnl": 13168,
+    "peak_cap": 60000,
+    "avg_cap": 45712,
+    "ret_on_peak": 21.9,
+    "spy_same_avg_cap": 5045
+   }
+  },
+  "lanes": {
+   "dip": {
+    "trades": 1733,
+    "win": 55.2,
+    "avg": 0.83,
+    "pnl": 14449
+   },
+   "power": {
+    "trades": 1024,
+    "win": 54.3,
+    "avg": 4.76,
+    "pnl": 48769
+   },
+   "shock": {
+    "trades": 2037,
+    "win": 54.9,
+    "avg": 1.79,
+    "pnl": 36494
+   }
+  },
+  "oos_2022_on": {
+   "trades": 2631,
+   "pnl": 60774,
+   "win": 53.9,
+   "avg": 2.31,
+   "per_year": 12661.0
+  }
+ },
+ "OLD + NEW (power, V-reversal, small shock, RS leader, shock, leader dip)": {
+  "years": {
+   "2016": {
+    "trades": 235,
+    "win": 58.3,
+    "pnl": 8066,
+    "peak_cap": 74000,
+    "avg_cap": 26111,
+    "ret_on_peak": 10.9,
+    "spy_same_avg_cap": 3547
+   },
+   "2017": {
+    "trades": 322,
+    "win": 61.8,
+    "pnl": 11299,
+    "peak_cap": 66000,
+    "avg_cap": 51454,
+    "ret_on_peak": 17.1,
+    "spy_same_avg_cap": 10693
+   },
+   "2018": {
+    "trades": 472,
+    "win": 55.1,
+    "pnl": 4797,
+    "peak_cap": 75000,
+    "avg_cap": 55450,
+    "ret_on_peak": 6.4,
+    "spy_same_avg_cap": -2910
+   },
+   "2019": {
+    "trades": 449,
+    "win": 60.8,
+    "pnl": 13215,
+    "peak_cap": 87000,
+    "avg_cap": 61889,
+    "ret_on_peak": 15.2,
+    "spy_same_avg_cap": 19240
+   },
+   "2020": {
+    "trades": 648,
+    "win": 62.8,
+    "pnl": 56853,
+    "peak_cap": 108000,
+    "avg_cap": 76605,
+    "ret_on_peak": 52.6,
+    "spy_same_avg_cap": 13203
+   },
+   "2021": {
+    "trades": 584,
+    "win": 50.2,
+    "pnl": -1317,
+    "peak_cap": 105000,
+    "avg_cap": 71698,
+    "ret_on_peak": -1.3,
+    "spy_same_avg_cap": 21872
+   },
+   "2022": {
+    "trades": 760,
+    "win": 49.7,
+    "pnl": 4897,
+    "peak_cap": 118000,
+    "avg_cap": 85717,
+    "ret_on_peak": 4.1,
+    "spy_same_avg_cap": -15983
+   },
+   "2023": {
+    "trades": 663,
+    "win": 55.4,
+    "pnl": 26829,
+    "peak_cap": 103000,
+    "avg_cap": 84444,
+    "ret_on_peak": 26.0,
+    "spy_same_avg_cap": 22554
+   },
+   "2024": {
+    "trades": 668,
+    "win": 57.8,
+    "pnl": 30622,
+    "peak_cap": 116000,
+    "avg_cap": 86349,
+    "ret_on_peak": 26.4,
+    "spy_same_avg_cap": 22096
+   },
+   "2025": {
+    "trades": 704,
+    "win": 59.4,
+    "pnl": 32995,
+    "peak_cap": 109000,
+    "avg_cap": 88124,
+    "ret_on_peak": 30.3,
+    "spy_same_avg_cap": 15870
+   },
+   "2026": {
+    "trades": 589,
+    "win": 49.2,
+    "pnl": 15664,
+    "peak_cap": 107000,
+    "avg_cap": 88465,
+    "ret_on_peak": 14.6,
+    "spy_same_avg_cap": 9764
+   }
+  },
+  "lanes": {
+   "dip": {
+    "trades": 1678,
+    "win": 54.8,
+    "avg": 0.6,
+    "pnl": 10066
+   },
+   "power": {
+    "trades": 854,
+    "win": 54.1,
+    "avg": 5.15,
+    "pnl": 44013
+   },
+   "rsl": {
+    "trades": 807,
+    "win": 56.4,
+    "avg": 6.44,
+    "pnl": 52003
+   },
+   "shock": {
+    "trades": 1701,
+    "win": 54.4,
+    "avg": 1.34,
+    "pnl": 22821
+   },
+   "small": {
+    "trades": 671,
+    "win": 60.1,
+    "avg": 4.74,
+    "pnl": 31828
+   },
+   "vrev": {
+    "trades": 383,
+    "win": 63.4,
+    "avg": 11.28,
+    "pnl": 43189
+   }
+  },
+  "oos_2022_on": {
+   "trades": 3384,
+   "pnl": 111007,
+   "win": 54.3,
+   "avg": 3.28,
+   "per_year": 23126.0
+  }
+ }
+}

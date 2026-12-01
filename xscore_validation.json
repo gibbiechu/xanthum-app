@@ -1,0 +1,29 @@
+{
+ "horizon_days": 60,
+ "buckets": {
+  "1-3": {
+   "n": 2957,
+   "avg_excess_pct": 0.44,
+   "beat_spy_pct": 49.2
+  },
+  "4-5": {
+   "n": 3207,
+   "avg_excess_pct": 0.06,
+   "beat_spy_pct": 47.6
+  },
+  "6-7": {
+   "n": 4323,
+   "avg_excess_pct": 0.85,
+   "beat_spy_pct": 48.4
+  },
+  "8-10": {
+   "n": 5977,
+   "avg_excess_pct": 1.6,
+   "beat_spy_pct": 50.3
+  }
+ },
+ "samples": 16464,
+ "caveat": "Large-cap US stocks 2014-2026, survivor-biased list (today's winners) \u2014 real edge is smaller. Not advice.",
+ "made": "2026-10-03",
+ "verdict": "WEAK edge: high scores beat low scores by ~1 pt over 60 days, but each bucket beats SPY only ~50% of the time. Use as a ranking aid, not a buy signal."
+}

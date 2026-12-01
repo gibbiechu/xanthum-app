@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Donald Trump",
+    "handle": "realDonaldTrump",
+    "news_q": "Trump (stock OR stocks OR shares OR tariff OR tariffs OR \"buy\")",
+    "note": "Posts mostly on Truth Social \u2014 covered through news reports of those posts."
+  },
+  {
+    "name": "Elon Musk",
+    "handle": "elonmusk",
+    "news_q": "\"Elon Musk\" (stock OR shares OR Tesla OR xAI)"
+  },
+  {
+    "name": "Jensen Huang",
+    "handle": null,
+    "news_q": "\"Jensen Huang\""
+  },
+  {
+    "name": "Warren Buffett",
+    "handle": null,
+    "news_q": "(\"Warren Buffett\" OR Berkshire) (buys OR stake OR sells OR shares)"
+  },
+  {
+    "name": "Cathie Wood",
+    "handle": "CathieDWood",
+    "news_q": "\"Cathie Wood\" (buys OR sells OR ARK)"
+  },
+  {
+    "name": "Bill Ackman",
+    "handle": "BillAckman",
+    "news_q": "\"Bill Ackman\" (stake OR buys OR Pershing OR shares)"
+  },
+  {
+    "name": "Anthony Tan (Grab)",
+    "handle": null,
+    "news_q": "\"Anthony Tan\" Grab"
+  },
+  {
+    "name": "Fed Chair",
+    "handle": null,
+    "news_q": "\"Fed chair\" (rates OR inflation OR cut OR hike)"
+  },
+  {
+    "name": "Serenity",
+    "handle": "aleabitoreddit",
+    "news_q": "(aleabitoreddit OR \"Serenity\") (stock OR stocks OR semiconductor OR picks)",
+    "custom": true,
+    "note": "AI/semiconductor supply-chain analyst on X (~700K followers)."
+  },
+  {
+    "name": "Trump Stock Tracker",
+    "handle": "DJTRadar",
+    "news_q": "\"Donald Trump Stock Tracker\" OR DJTRadar",
+    "custom": true,
+    "note": "Third-party account tracking Trump's disclosed trades \u2014 not affiliated with Trump."
+  },
+  {
+    "name": "Value Investing Edge (StonkValue)",
+    "handle": "StonkValue",
+    "news_q": "\"StonkValue\"",
+    "custom": true,
+    "note": "Value-investing stock picks on X."
+  },
+  {
+    "name": "Bill Brooklyn",
+    "handle": "BillBrooklyn10",
+    "news_q": "\"BillBrooklyn10\"",
+    "custom": true,
+    "note": "Stock picks on X."
+  },
+  {
+    "name": "Corleone Investments",
+    "handle": "Corleoneinvest",
+    "news_q": "\"Corleoneinvest\"",
+    "custom": true,
+    "note": "Stock picks on X."
+  },
+  {
+    "name": "S&B Research (SB50Markets)",
+    "handle": "SB50Markets",
+    "news_q": "\"SB50Markets\"",
+    "custom": true,
+    "note": "Stock research on X."
+  },
+  {
+    "name": "@pelositracker",
+    "handle": "pelositracker",
+    "news_q": "\"pelositracker\"",
+    "custom": true
+  }
+]

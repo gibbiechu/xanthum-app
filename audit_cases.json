@@ -1,0 +1,8 @@
+[
+ {
+  "name": "learned: earnings warning (SUPN 2026-08-03 lost -1.05%)",
+  "check": "earnings",
+  "cap": 7,
+  "evidence": "earnings Aug 03 inside the window"
+ }
+]

@@ -1,0 +1,6 @@
+{
+  "mode": "dynamic",
+  "stocks": [],
+  "tradingagents_tickers": [],
+  "_note": "Stocks version — no fixed watchlist. scanner.py rebuilds the scan universe fresh every morning from movers, Reddit, and news. This file is kept only for manual overrides: add tickers to 'stocks' to force-include them in every scan regardless of the dynamic sources."
+}

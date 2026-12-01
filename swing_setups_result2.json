@@ -1,0 +1,66 @@
+{
+ "E2b breakout, NO volume filter": {
+  "all": {
+   "n": 2163,
+   "win": 38.7,
+   "exp_r": 0.127,
+   "avg_ret_pct": 0.86,
+   "pf": 1.2,
+   "total_r": 273.8
+  },
+  "oos_since_2024H2": {
+   "n": 1027,
+   "win": 39.2,
+   "exp_r": 0.132,
+   "avg_ret_pct": 0.92,
+   "pf": 1.21,
+   "total_r": 135.5
+  },
+  "halves_positive": "8/11",
+  "per_half": [
+   0.188,
+   -0.299,
+   -0.236,
+   0.139,
+   0.129,
+   0.367,
+   0.187,
+   0.218,
+   0.045,
+   0.237,
+   -0.168
+  ]
+ },
+ "E5 COMBO: breakout+vol first, then current": {
+  "all": {
+   "n": 3337,
+   "win": 38.4,
+   "exp_r": 0.13,
+   "avg_ret_pct": 0.93,
+   "pf": 1.21,
+   "total_r": 433.9
+  },
+  "oos_since_2024H2": {
+   "n": 1573,
+   "win": 40.3,
+   "exp_r": 0.196,
+   "avg_ret_pct": 1.41,
+   "pf": 1.32,
+   "total_r": 307.6
+  },
+  "halves_positive": "7/11",
+  "per_half": [
+   -0.01,
+   -0.239,
+   -0.27,
+   0.201,
+   0.155,
+   0.31,
+   0.197,
+   0.261,
+   0.328,
+   0.205,
+   -0.21
+  ]
+ }
+}

@@ -1,0 +1,1045 @@
+{
+ "market": {
+  "hold10": {
+   "trend": {
+    "BEAR": {
+     "days": 402,
+     "avg": 1.25,
+     "up%": 64.4
+    },
+    "BULL": {
+     "days": 1964,
+     "avg": 0.24,
+     "up%": 59.5
+    },
+    "PULLBACK": {
+     "days": 463,
+     "avg": 0.6,
+     "up%": 62.9
+    }
+   },
+   "vix": {
+    "CALM": {
+     "days": 1217,
+     "avg": 0.13,
+     "up%": 59.8
+    },
+    "FEAR": {
+     "days": 470,
+     "avg": 1.0,
+     "up%": 63.4
+    },
+    "NORMAL": {
+     "days": 984,
+     "avg": 0.26,
+     "up%": 58.5
+    },
+    "PANIC": {
+     "days": 158,
+     "avg": 2.28,
+     "up%": 73.4
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "days": 649,
+     "avg": 0.23,
+     "up%": 57.0
+    },
+    "rates flat/down": {
+     "days": 2180,
+     "avg": 0.51,
+     "up%": 61.8
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "days": 430,
+     "avg": 0.46,
+     "up%": 56.7
+    },
+    "oil normal": {
+     "days": 2399,
+     "avg": 0.44,
+     "up%": 61.4
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "days": 259,
+     "avg": 0.63,
+     "up%": 57.1
+    },
+    "credit ok": {
+     "days": 2570,
+     "avg": 0.42,
+     "up%": 61.1
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "days": 455,
+     "avg": 0.98,
+     "up%": 65.3
+    },
+    "broad": {
+     "days": 2374,
+     "avg": 0.34,
+     "up%": 59.9
+    }
+   }
+  },
+  "hold20": {
+   "trend": {
+    "BEAR": {
+     "days": 402,
+     "avg": 2.81,
+     "up%": 66.4
+    },
+    "BULL": {
+     "days": 1956,
+     "avg": 0.7,
+     "up%": 66.3
+    },
+    "PULLBACK": {
+     "days": 461,
+     "avg": 1.48,
+     "up%": 66.8
+    }
+   },
+   "vix": {
+    "CALM": {
+     "days": 1210,
+     "avg": 0.43,
+     "up%": 65.0
+    },
+    "FEAR": {
+     "days": 470,
+     "avg": 1.98,
+     "up%": 70.0
+    },
+    "NORMAL": {
+     "days": 981,
+     "avg": 0.79,
+     "up%": 63.1
+    },
+    "PANIC": {
+     "days": 158,
+     "avg": 6.11,
+     "up%": 86.1
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "days": 639,
+     "avg": 0.86,
+     "up%": 61.7
+    },
+    "rates flat/down": {
+     "days": 2180,
+     "avg": 1.21,
+     "up%": 67.8
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "days": 420,
+     "avg": 1.07,
+     "up%": 64.8
+    },
+    "oil normal": {
+     "days": 2399,
+     "avg": 1.14,
+     "up%": 66.7
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "days": 258,
+     "avg": 1.88,
+     "up%": 55.4
+    },
+    "credit ok": {
+     "days": 2561,
+     "avg": 1.06,
+     "up%": 67.5
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "days": 445,
+     "avg": 2.18,
+     "up%": 71.2
+    },
+    "broad": {
+     "days": 2374,
+     "avg": 0.93,
+     "up%": 65.5
+    }
+   }
+  }
+ },
+ "setups": {
+  "SHOCK (+8% on 2x vol), hold 20": {
+   "all": {
+    "n": 5100,
+    "net": 2.44,
+    "win": 56.3,
+    "edge": 0.8,
+    "band": 0.67,
+    "months": 135
+   },
+   "trend": {
+    "BEAR": {
+     "n": 910,
+     "net": 5.21,
+     "win": 68.2,
+     "edge": 2.09,
+     "band": 2.5,
+     "months": 30
+    },
+    "BULL": {
+     "n": 3544,
+     "net": 1.85,
+     "win": 53.3,
+     "edge": 0.53,
+     "band": 0.84,
+     "months": 119
+    },
+    "PULLBACK": {
+     "n": 646,
+     "net": 1.78,
+     "win": 56.0,
+     "edge": 0.48,
+     "band": 2.0,
+     "months": 58
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 1779,
+     "net": 1.62,
+     "win": 54.3,
+     "edge": 0.71,
+     "band": 1.14,
+     "months": 85
+    },
+    "FEAR": {
+     "n": 905,
+     "net": 3.73,
+     "win": 60.8,
+     "edge": 0.95,
+     "band": 2.32,
+     "months": 52
+    },
+    "NORMAL": {
+     "n": 1955,
+     "net": 1.22,
+     "win": 51.4,
+     "edge": 0.36,
+     "band": 1.16,
+     "months": 89
+    },
+    "PANIC": {
+     "n": 461,
+     "net": 8.25,
+     "win": 76.4,
+     "edge": 2.75,
+     "band": 3.24,
+     "months": 24
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 1265,
+     "net": 2.05,
+     "win": 54.2,
+     "edge": 0.99,
+     "band": 1.93,
+     "months": 57
+    },
+    "rates flat/down": {
+     "n": 3835,
+     "net": 2.57,
+     "win": 57.0,
+     "edge": 0.74,
+     "band": 0.77,
+     "months": 118
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 662,
+     "net": 3.28,
+     "win": 55.9,
+     "edge": 1.68,
+     "band": 2.7,
+     "months": 35
+    },
+    "oil normal": {
+     "n": 4438,
+     "net": 2.32,
+     "win": 56.4,
+     "edge": 0.67,
+     "band": 0.77,
+     "months": 128
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 363,
+     "net": 2.51,
+     "win": 58.7,
+     "edge": 1.41,
+     "band": 2.82,
+     "months": 33
+    },
+    "credit ok": {
+     "n": 4737,
+     "net": 2.44,
+     "win": 56.2,
+     "edge": 0.76,
+     "band": 0.76,
+     "months": 133
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 815,
+     "net": 4.05,
+     "win": 64.4,
+     "edge": 0.89,
+     "band": 2.28,
+     "months": 63
+    },
+    "broad": {
+     "n": 4285,
+     "net": 2.14,
+     "win": 54.8,
+     "edge": 0.79,
+     "band": 0.77,
+     "months": 134
+    }
+   }
+  },
+  "LEADER DIP (RSI2<10, uptrend, RS60\u2265+10%, SPY 5d<-1%), hold 10": {
+   "all": {
+    "n": 6675,
+    "net": 1.11,
+    "win": 57.1,
+    "edge": 1.29,
+    "band": 0.57,
+    "months": 99
+   },
+   "trend": {
+    "BEAR": {
+     "n": 1846,
+     "net": 0.82,
+     "win": 54.7,
+     "edge": 1.75,
+     "band": 1.46,
+     "months": 28
+    },
+    "BULL": {
+     "n": 2518,
+     "net": 1.32,
+     "win": 58.7,
+     "edge": 0.89,
+     "band": 0.93,
+     "months": 66
+    },
+    "PULLBACK": {
+     "n": 2311,
+     "net": 1.13,
+     "win": 57.2,
+     "edge": 1.37,
+     "band": 1.09,
+     "months": 51
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 579,
+     "net": 0.92,
+     "win": 56.6,
+     "edge": 0.74,
+     "band": 1.37,
+     "months": 32
+    },
+    "FEAR": {
+     "n": 2454,
+     "net": -0.03,
+     "win": 50.6,
+     "edge": 0.72,
+     "band": 1.06,
+     "months": 45
+    },
+    "NORMAL": {
+     "n": 2555,
+     "net": 0.95,
+     "win": 57.8,
+     "edge": 0.91,
+     "band": 0.82,
+     "months": 63
+    },
+    "PANIC": {
+     "n": 1087,
+     "net": 4.17,
+     "win": 70.5,
+     "edge": 3.8,
+     "band": 2.39,
+     "months": 24
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 2390,
+     "net": 0.72,
+     "win": 53.6,
+     "edge": 1.39,
+     "band": 1.3,
+     "months": 37
+    },
+    "rates flat/down": {
+     "n": 4285,
+     "net": 1.33,
+     "win": 59.0,
+     "edge": 1.24,
+     "band": 0.77,
+     "months": 82
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 1525,
+     "net": 1.52,
+     "win": 54.2,
+     "edge": 1.56,
+     "band": 1.46,
+     "months": 19
+    },
+    "oil normal": {
+     "n": 5150,
+     "net": 0.99,
+     "win": 57.9,
+     "edge": 1.22,
+     "band": 0.6,
+     "months": 88
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 1158,
+     "net": 0.88,
+     "win": 56.8,
+     "edge": 1.8,
+     "band": 1.76,
+     "months": 28
+    },
+    "credit ok": {
+     "n": 5517,
+     "net": 1.16,
+     "win": 57.2,
+     "edge": 1.19,
+     "band": 0.56,
+     "months": 95
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 1229,
+     "net": 1.13,
+     "win": 59.7,
+     "edge": 1.72,
+     "band": 1.17,
+     "months": 35
+    },
+    "broad": {
+     "n": 5446,
+     "net": 1.11,
+     "win": 56.5,
+     "edge": 1.2,
+     "band": 0.58,
+     "months": 90
+    }
+   }
+  },
+  "PLAIN DIP (RSI2<10, uptrend), hold 10": {
+   "all": {
+    "n": 44159,
+    "net": 0.58,
+    "win": 54.2,
+    "edge": 0.37,
+    "band": 0.23,
+    "months": 127
+   },
+   "trend": {
+    "BEAR": {
+     "n": 3884,
+     "net": 0.9,
+     "win": 54.2,
+     "edge": 1.43,
+     "band": 1.21,
+     "months": 32
+    },
+    "BULL": {
+     "n": 31724,
+     "net": 0.44,
+     "win": 52.9,
+     "edge": 0.02,
+     "band": 0.51,
+     "months": 113
+    },
+    "PULLBACK": {
+     "n": 8551,
+     "net": 0.93,
+     "win": 58.7,
+     "edge": 1.21,
+     "band": 0.78,
+     "months": 56
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 17516,
+     "net": 0.25,
+     "win": 52.5,
+     "edge": -0.02,
+     "band": 0.32,
+     "months": 81
+    },
+    "FEAR": {
+     "n": 7701,
+     "net": 0.41,
+     "win": 54.0,
+     "edge": 0.64,
+     "band": 0.79,
+     "months": 55
+    },
+    "NORMAL": {
+     "n": 17076,
+     "net": 0.59,
+     "win": 53.9,
+     "edge": 0.3,
+     "band": 0.47,
+     "months": 86
+    },
+    "PANIC": {
+     "n": 1866,
+     "net": 4.29,
+     "win": 73.0,
+     "edge": 3.58,
+     "band": 1.96,
+     "months": 25
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 11652,
+     "net": 0.33,
+     "win": 51.6,
+     "edge": 0.39,
+     "band": 0.6,
+     "months": 60
+    },
+    "rates flat/down": {
+     "n": 32507,
+     "net": 0.67,
+     "win": 55.1,
+     "edge": 0.37,
+     "band": 0.28,
+     "months": 110
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 7348,
+     "net": 0.89,
+     "win": 53.4,
+     "edge": 0.6,
+     "band": 0.71,
+     "months": 39
+    },
+    "oil normal": {
+     "n": 36811,
+     "net": 0.52,
+     "win": 54.3,
+     "edge": 0.33,
+     "band": 0.26,
+     "months": 121
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 2362,
+     "net": 0.85,
+     "win": 55.1,
+     "edge": 1.51,
+     "band": 1.5,
+     "months": 31
+    },
+    "credit ok": {
+     "n": 41797,
+     "net": 0.56,
+     "win": 54.1,
+     "edge": 0.31,
+     "band": 0.26,
+     "months": 126
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 7529,
+     "net": 1.27,
+     "win": 59.5,
+     "edge": 1.28,
+     "band": 0.97,
+     "months": 64
+    },
+    "broad": {
+     "n": 36630,
+     "net": 0.44,
+     "win": 53.1,
+     "edge": 0.19,
+     "band": 0.37,
+     "months": 127
+    }
+   }
+  },
+  "BREAKOUT (20d high, 1.5x vol, uptrend), hold 20": {
+   "all": {
+    "n": 17983,
+    "net": 1.04,
+    "win": 54.9,
+    "edge": -0.22,
+    "band": 0.37,
+    "months": 127
+   },
+   "trend": {
+    "BEAR": {
+     "n": 1018,
+     "net": 2.24,
+     "win": 62.7,
+     "edge": 0.18,
+     "band": 1.91,
+     "months": 31
+    },
+    "BULL": {
+     "n": 15048,
+     "net": 0.93,
+     "win": 54.1,
+     "edge": -0.33,
+     "band": 0.45,
+     "months": 112
+    },
+    "PULLBACK": {
+     "n": 1917,
+     "net": 1.26,
+     "win": 57.0,
+     "edge": 0.37,
+     "band": 1.3,
+     "months": 56
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 9302,
+     "net": 0.61,
+     "win": 54.1,
+     "edge": -0.3,
+     "band": 0.42,
+     "months": 81
+    },
+    "FEAR": {
+     "n": 2069,
+     "net": 2.33,
+     "win": 58.0,
+     "edge": -0.6,
+     "band": 1.16,
+     "months": 54
+    },
+    "NORMAL": {
+     "n": 6295,
+     "net": 1.08,
+     "win": 54.4,
+     "edge": -0.04,
+     "band": 0.62,
+     "months": 86
+    },
+    "PANIC": {
+     "n": 317,
+     "net": 4.66,
+     "win": 69.1,
+     "edge": 0.7,
+     "band": 2.56,
+     "months": 20
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 3970,
+     "net": 0.71,
+     "win": 53.3,
+     "edge": -0.49,
+     "band": 8.58,
+     "months": 60
+    },
+    "rates flat/down": {
+     "n": 14013,
+     "net": 1.14,
+     "win": 55.4,
+     "edge": -0.15,
+     "band": 0.44,
+     "months": 111
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 2920,
+     "net": 1.41,
+     "win": 53.4,
+     "edge": 0.19,
+     "band": 1.06,
+     "months": 39
+    },
+    "oil normal": {
+     "n": 15063,
+     "net": 0.97,
+     "win": 55.2,
+     "edge": -0.3,
+     "band": 0.38,
+     "months": 121
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 398,
+     "net": 0.31,
+     "win": 52.3,
+     "edge": -0.28,
+     "band": 2.15,
+     "months": 28
+    },
+    "credit ok": {
+     "n": 17585,
+     "net": 1.06,
+     "win": 55.0,
+     "edge": -0.22,
+     "band": 0.49,
+     "months": 126
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 2188,
+     "net": 1.21,
+     "win": 56.5,
+     "edge": -0.11,
+     "band": 0.76,
+     "months": 60
+    },
+    "broad": {
+     "n": 15795,
+     "net": 1.02,
+     "win": 54.7,
+     "edge": -0.24,
+     "band": 0.48,
+     "months": 127
+    }
+   }
+  },
+  "ZONE TOUCH 200d (low \u2264 200d, was \u22653% above 5d ago, uptrend), hold 20": {
+   "all": {
+    "n": 11139,
+    "net": 1.09,
+    "win": 54.3,
+    "edge": 0.89,
+    "band": 0.37,
+    "months": 127
+   },
+   "trend": {
+    "BEAR": {
+     "n": 2538,
+     "net": 1.67,
+     "win": 56.5,
+     "edge": 2.5,
+     "band": 1.1,
+     "months": 32
+    },
+    "BULL": {
+     "n": 5492,
+     "net": 0.72,
+     "win": 51.5,
+     "edge": -0.09,
+     "band": 0.61,
+     "months": 111
+    },
+    "PULLBACK": {
+     "n": 3109,
+     "net": 1.29,
+     "win": 57.6,
+     "edge": 1.31,
+     "band": 1.5,
+     "months": 55
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 2798,
+     "net": 0.47,
+     "win": 50.5,
+     "edge": -0.19,
+     "band": 0.82,
+     "months": 81
+    },
+    "FEAR": {
+     "n": 2726,
+     "net": 0.66,
+     "win": 56.8,
+     "edge": 1.35,
+     "band": 0.95,
+     "months": 55
+    },
+    "NORMAL": {
+     "n": 4042,
+     "net": 1.12,
+     "win": 52.3,
+     "edge": 0.34,
+     "band": 0.72,
+     "months": 87
+    },
+    "PANIC": {
+     "n": 1573,
+     "net": 2.88,
+     "win": 62.1,
+     "edge": 3.46,
+     "band": 1.71,
+     "months": 25
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 3064,
+     "net": 1.61,
+     "win": 55.5,
+     "edge": 1.44,
+     "band": 0.88,
+     "months": 56
+    },
+    "rates flat/down": {
+     "n": 8075,
+     "net": 0.9,
+     "win": 53.9,
+     "edge": 0.68,
+     "band": 0.45,
+     "months": 110
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 1528,
+     "net": 1.63,
+     "win": 55.2,
+     "edge": 0.76,
+     "band": 1.22,
+     "months": 40
+    },
+    "oil normal": {
+     "n": 9611,
+     "net": 1.01,
+     "win": 54.2,
+     "edge": 0.91,
+     "band": 0.44,
+     "months": 120
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 1574,
+     "net": 3.23,
+     "win": 60.6,
+     "edge": 2.07,
+     "band": 1.36,
+     "months": 30
+    },
+    "credit ok": {
+     "n": 9565,
+     "net": 0.74,
+     "win": 53.3,
+     "edge": 0.7,
+     "band": 0.61,
+     "months": 126
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 2400,
+     "net": 2.26,
+     "win": 59.2,
+     "edge": 1.62,
+     "band": 1.05,
+     "months": 63
+    },
+    "broad": {
+     "n": 8739,
+     "net": 0.77,
+     "win": 53.0,
+     "edge": 0.69,
+     "band": 0.61,
+     "months": 126
+    }
+   }
+  },
+  "ZONE TOUCH 100d (low \u2264 100d, was \u22653% above 5d ago, uptrend), hold 20": {
+   "all": {
+    "n": 15410,
+    "net": 1.15,
+    "win": 54.7,
+    "edge": 0.76,
+    "band": 0.34,
+    "months": 127
+   },
+   "trend": {
+    "BEAR": {
+     "n": 2506,
+     "net": 1.24,
+     "win": 56.8,
+     "edge": 2.25,
+     "band": 1.43,
+     "months": 32
+    },
+    "BULL": {
+     "n": 8682,
+     "net": 0.65,
+     "win": 51.0,
+     "edge": -0.21,
+     "band": 0.5,
+     "months": 111
+    },
+    "PULLBACK": {
+     "n": 4222,
+     "net": 2.12,
+     "win": 61.0,
+     "edge": 1.88,
+     "band": 1.24,
+     "months": 56
+    }
+   },
+   "vix": {
+    "CALM": {
+     "n": 4415,
+     "net": 0.41,
+     "win": 50.3,
+     "edge": -0.14,
+     "band": 0.49,
+     "months": 80
+    },
+    "FEAR": {
+     "n": 3551,
+     "net": 1.28,
+     "win": 59.3,
+     "edge": 1.39,
+     "band": 1.22,
+     "months": 55
+    },
+    "NORMAL": {
+     "n": 5820,
+     "net": 0.93,
+     "win": 52.0,
+     "edge": 0.16,
+     "band": 0.71,
+     "months": 86
+    },
+    "PANIC": {
+     "n": 1624,
+     "net": 3.66,
+     "win": 65.8,
+     "edge": 4.02,
+     "band": 1.98,
+     "months": 25
+    }
+   },
+   "rates": {
+    "RATES UP": {
+     "n": 4288,
+     "net": 1.47,
+     "win": 55.1,
+     "edge": 1.14,
+     "band": 0.83,
+     "months": 59
+    },
+    "rates flat/down": {
+     "n": 11122,
+     "net": 1.03,
+     "win": 54.5,
+     "edge": 0.62,
+     "band": 0.43,
+     "months": 111
+    }
+   },
+   "oil": {
+    "OIL SPIKE": {
+     "n": 2336,
+     "net": 1.95,
+     "win": 55.7,
+     "edge": 0.75,
+     "band": 0.97,
+     "months": 38
+    },
+    "oil normal": {
+     "n": 13074,
+     "net": 1.0,
+     "win": 54.5,
+     "edge": 0.77,
+     "band": 0.44,
+     "months": 119
+    }
+   },
+   "credit": {
+    "CREDIT STRESS": {
+     "n": 1534,
+     "net": 2.64,
+     "win": 60.8,
+     "edge": 1.79,
+     "band": 1.45,
+     "months": 29
+    },
+    "credit ok": {
+     "n": 13876,
+     "net": 0.98,
+     "win": 54.0,
+     "edge": 0.65,
+     "band": 0.46,
+     "months": 126
+    }
+   },
+   "breadth": {
+    "NARROW": {
+     "n": 2871,
+     "net": 2.07,
+     "win": 58.8,
+     "edge": 1.56,
+     "band": 1.16,
+     "months": 62
+    },
+    "broad": {
+     "n": 12539,
+     "net": 0.94,
+     "win": 53.7,
+     "edge": 0.58,
+     "band": 0.54,
+     "months": 127
+    }
+   }
+  }
+ },
+ "now": {
+  "trend": "BULL",
+  "vix": "CALM",
+  "rates": "RATES UP",
+  "oil": "oil normal",
+  "credit": "credit ok",
+  "breadth": "NARROW",
+  "date": "2026-10-12"
+ }
+}

@@ -1,0 +1,107 @@
+# --- secrets / credentials (never commit) ---
+.env
+.env.*
+!.env.example
+push_vapid.json
+push_subs.json
+ai_brain.json
+*.pem
+*.key
+
+# --- environments / caches ---
+.venv/
+__pycache__/
+*.pyc
+.claude/
+node_modules/
+.DS_Store
+
+# --- optional / heavy vendor code (install separately, see README) ---
+vendor/HermesAgent/
+vendor/tradingview-mcp/
+
+# --- runtime state, caches, logs (each machine builds its own) ---
+*.log
+*.pid
+net_trace.log
+telegram_files/
+sec_cache/
+scenario_cache/
+reports/
+notifications.json
+*_cache.json
+*_cache_*.json
+*_state.json
+*_log.json
+*_sent.json
+*_alerted.json
+*_seen.json
+*_track.json
+*_history.json
+*_spend.json
+*_last*.json
+paper_*.json
+signal_snapshots.json
+signals_log.md
+post_mortems.json
+holding_*.json
+holdings_review_cache.json
+manual_holdings.json
+trades.json
+debate_cache.json
+engine_events.json
+market_brain*.json
+scan_*.json
+dashboard.html
+telegram_dedupe.json
+moomoo_probe.json
+moomoo_raw.txt
+moomoo_sigs.txt
+catalyst_*.json
+early_radar_*.json
+lens_*.jsonl
+lens_track_record.json
+researched_tickers.json
+position_peaks.json
+claude_spend.json
+
+# --- market data (large; rebuild with research/*_download.py) ---
+backtest_data*/
+markets/*/
+!markets/README.md
+
+# --- personal archive ---
+*_backup_*
+*_ori_*
+*.bak
+*.tmp
+
+# --- tracked config that the patterns above would catch ---
+!scan_tuning.json
+!audit_cases.json
+!learned_rules.json
+!signal_ledger.jsonl
+!config.json
+.scenario_cache/
+last_good_prices.json
+bursa_screen.json
+bursa_universe.json
+bursa_*_cache.json
+backfill_*.json
+report_summaries.json
+.mcp.json
+demo_paper_live*.json
+
+# not for handoff
+pitch_slide_*.html
+.notify.lock
+vendor/tradingview-mcp/
+
+research/adaption_dataset/_bars/
+adaption_log.json
+adaption_test_result.json
+
+# internal lab (2026-11-14)
+research/lab/.lab_token
+research/lab/runs/
+research/adaption_model/

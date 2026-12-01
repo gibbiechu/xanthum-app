@@ -1,0 +1,8 @@
+{
+  "atlas_path": "/Users/ginniechu/Desktop/XANTHUM-App/vendor/tradingview-mcp",
+  "data_source": "yfinance",
+  "atlas_cdp_enabled": false,
+  "scan_universe": "dynamic",
+  "max_scan_tickers": 300,
+  "min_market_cap": 500000000
+}

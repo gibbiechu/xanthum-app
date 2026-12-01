@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XANTHUM — AI Investment Terminal</title>
+<style>
+  :root{
+    --bg:#0a0d16; --bg2:#0f1424; --panel:#131a2e; --edge:rgba(255,255,255,.08);
+    --txt:#e8ecf4; --mut:#8b93a7; --acc:#7c9cff; --acc2:#b57cff;
+    --grn:#22c55e; --red:#f0475e; --amb:#f5a623;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{
+    background:radial-gradient(1200px 600px at 20% -10%, #1a2140 0%, var(--bg) 55%),
+               radial-gradient(1000px 700px at 100% 0%, #24163c 0%, transparent 50%), var(--bg);
+    color:var(--txt); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px}
+  .sub{color:var(--mut)}
+
+  /* nav */
+  nav{display:flex; align-items:center; justify-content:space-between; padding:20px 0}
+  .logo{display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; letter-spacing:.5px}
+  .logo .mark{width:28px; height:28px; border-radius:7px; background:linear-gradient(135deg,var(--acc),var(--acc2)); display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:800; color:#0a0d16}
+  .navlinks{display:flex; gap:28px; font-size:14px; color:var(--mut)}
+  .navlinks a:hover{color:var(--txt)}
+  .cta-small{background:var(--txt); color:#0a0d16; padding:9px 18px; border-radius:8px; font-size:13.5px; font-weight:700; text-decoration:none; white-space:nowrap}
+
+  /* hero */
+  .hero{padding:90px 0 60px; text-align:center}
+  .pill{display:inline-flex; align-items:center; gap:7px; padding:6px 14px; border:1px solid var(--edge); border-radius:999px; font-size:12.5px; color:var(--mut); margin-bottom:26px}
+  .pill .dot{width:6px; height:6px; border-radius:50%; background:var(--grn); box-shadow:0 0 8px var(--grn)}
+  h1{font-size:52px; font-weight:800; line-height:1.12; letter-spacing:-1.2px; max-width:780px; margin:0 auto 20px}
+  h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .lede{font-size:18px; color:var(--mut); max-width:600px; margin:0 auto 36px}
+  .hero-ctas{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
+  .btn-primary{background:linear-gradient(90deg,var(--acc),var(--acc2)); color:#08090f; padding:14px 28px; border-radius:10px; font-weight:700; font-size:15px; text-decoration:none; border:none; cursor:pointer}
+  .btn-ghost{background:transparent; border:1px solid var(--edge); color:var(--txt); padding:14px 28px; border-radius:10px; font-weight:600; font-size:15px; text-decoration:none}
+  .disclaimer-tiny{font-size:12px; color:var(--mut); margin-top:18px; opacity:.7}
+
+  /* section shell */
+  section{padding:70px 0}
+  .eyebrow{font-size:12.5px; letter-spacing:1.5px; text-transform:uppercase; color:var(--acc); font-weight:700; margin-bottom:10px; text-align:center}
+  h2.sec-title{font-size:34px; font-weight:800; text-align:center; letter-spacing:-.6px; margin-bottom:14px}
+  .sec-sub{text-align:center; color:var(--mut); max-width:560px; margin:0 auto 48px; font-size:15.5px}
+
+  /* feature grid */
+  .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  .card{background:var(--panel); border:1px solid var(--edge); border-radius:14px; padding:26px}
+  .card .ico{width:38px; height:38px; border-radius:9px; background:rgba(124,156,255,.12); display:flex; align-items:center; justify-content:center; font-size:18px; margin-bottom:16px}
+  .card h3{font-size:16.5px; font-weight:700; margin-bottom:8px}
+  .card p{font-size:14px; color:var(--mut); line-height:1.55}
+
+  /* how it works */
+  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative}
+  .step{padding:0 16px; text-align:left; position:relative}
+  .step .n{font-size:34px; font-weight:800; color:var(--edge); -webkit-text-stroke:1px var(--acc); color:transparent; margin-bottom:10px}
+  .step h4{font-size:15px; font-weight:700; margin-bottom:6px}
+  .step p{font-size:13.5px; color:var(--mut)}
+
+  /* proof strip */
+  .proof{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; text-align:center}
+  .proof .stat{background:var(--panel); border:1px solid var(--edge); border-radius:14px; padding:26px 12px}
+  .proof .num{font-size:30px; font-weight:800; background:linear-gradient(90deg,var(--acc),var(--acc2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+  .proof .lbl{font-size:12.5px; color:var(--mut); margin-top:6px}
+
+  /* pricing */
+  .pricing-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; align-items:stretch}
+  .plan{background:var(--panel); border:1px solid var(--edge); border-radius:16px; padding:30px; display:flex; flex-direction:column}
+  .plan.feat{border-color:var(--acc); position:relative; background:linear-gradient(180deg, rgba(124,156,255,.08), var(--panel) 40%)}
+  .plan.feat::before{content:"MOST POPULAR"; position:absolute; top:-11px; left:50%; transform:translateX(-50%); background:linear-gradient(90deg,var(--acc),var(--acc2)); color:#08090f; font-size:10.5px; font-weight:800; letter-spacing:.8px; padding:4px 12px; border-radius:999px}
+  .plan-name{font-size:16px; font-weight:700; margin-bottom:6px}
+  .plan-desc{font-size:13px; color:var(--mut); margin-bottom:20px}
+  .plan-price{font-size:38px; font-weight:800; margin-bottom:2px}
+  .plan-price span{font-size:14px; font-weight:500; color:var(--mut)}
+  .plan-period{font-size:12.5px; color:var(--mut); margin-bottom:22px}
+  .plan-features{list-style:none; margin-bottom:26px; flex:1}
+  .plan-features li{font-size:13.5px; color:var(--txt); padding:8px 0; border-top:1px solid var(--edge); display:flex; gap:8px}
+  .plan-features li:first-child{border-top:none}
+  .plan-features li::before{content:"✓"; color:var(--grn); font-weight:800}
+  .plan-btn{text-align:center; padding:12px; border-radius:9px; font-weight:700; font-size:14px; text-decoration:none; border:1px solid var(--edge); color:var(--txt)}
+  .plan.feat .plan-btn{background:linear-gradient(90deg,var(--acc),var(--acc2)); color:#08090f; border:none}
+  .pricing-note{text-align:center; font-size:13px; color:var(--mut); margin-top:24px}
+
+  /* waitlist */
+  .waitlist{background:var(--panel); border:1px solid var(--edge); border-radius:20px; padding:56px 40px; text-align:center; position:relative; overflow:hidden}
+  .waitlist::before{content:""; position:absolute; inset:0; background:radial-gradient(500px 300px at 50% 0%, rgba(124,156,255,.14), transparent 70%); pointer-events:none}
+  .waitlist h2{font-size:30px; font-weight:800; margin-bottom:10px; letter-spacing:-.5px}
+  .waitlist p{color:var(--mut); font-size:15px; max-width:480px; margin:0 auto 28px}
+  .wl-form{display:flex; gap:10px; max-width:420px; margin:0 auto; flex-wrap:wrap; justify-content:center; position:relative; z-index:1}
+  .wl-form input[type=email]{flex:1; min-width:220px; background:#0a0d16; border:1px solid var(--edge); color:var(--txt); padding:13px 16px; border-radius:9px; font-size:14px; outline:none}
+  .wl-form input[type=email]:focus{border-color:var(--acc)}
+  .wl-form button{background:linear-gradient(90deg,var(--acc),var(--acc2)); color:#08090f; border:none; padding:13px 22px; border-radius:9px; font-weight:700; font-size:14px; cursor:pointer; white-space:nowrap}
+  .wl-note{font-size:12px; color:var(--mut); margin-top:14px; opacity:.75}
+  .wl-count{font-size:12.5px; color:var(--acc); margin-top:16px; font-weight:600}
+
+  /* conviction scale */
+  .conv-scale{display:flex; flex-direction:column; gap:10px; max-width:640px; margin:0 auto}
+  .conv-row{display:flex; align-items:center; gap:16px; background:var(--panel); border:1px solid var(--edge); border-radius:10px; padding:14px 18px}
+  .conv-badge{min-width:64px; text-align:center; font-weight:800; font-size:14px; padding:6px 0; border-radius:7px}
+  .conv-badge.lo{background:rgba(139,147,167,.15); color:var(--mut)}
+  .conv-badge.mid{background:rgba(245,166,35,.15); color:var(--amb)}
+  .conv-badge.hi{background:rgba(34,197,94,.15); color:var(--grn)}
+  .conv-row p{font-size:13.5px; color:var(--mut); margin:0}
+  .conv-row strong{color:var(--txt)}
+
+  /* track record */
+  .track-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+  .track-card{background:var(--panel); border:1px solid var(--edge); border-radius:14px; padding:24px}
+  .track-card h4{font-size:15.5px; font-weight:700; margin-bottom:8px; display:flex; align-items:center; gap:8px}
+  .track-card p{font-size:14px; color:var(--mut); line-height:1.6}
+
+  /* faq */
+  .faq-item{border-top:1px solid var(--edge); padding:22px 0}
+  .faq-item:last-child{border-bottom:1px solid var(--edge)}
+  .faq-item h4{font-size:15.5px; font-weight:700; margin-bottom:8px}
+  .faq-item p{font-size:14px; color:var(--mut); max-width:680px}
+
+  /* footer */
+  footer{padding:40px 0 60px; border-top:1px solid var(--edge); margin-top:40px}
+  .foot-grid{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:20px}
+  .foot-legal{font-size:12px; color:var(--mut); max-width:640px; line-height:1.7; opacity:.7}
+  .foot-brand{font-size:13px; color:var(--mut)}
+
+  @media(max-width:860px){
+    .grid, .steps, .proof, .pricing-grid{grid-template-columns:1fr}
+    h1{font-size:36px}
+    .navlinks{display:none}
+    .foot-grid{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav>
+    <div class="logo"><div class="mark">X</div> XANTHUM</div>
+    <div class="navlinks">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#track-record">Track record</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a href="#waitlist" class="cta-small">Join waitlist</a>
+  </nav>
+</div>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="pill"><span class="dot"></span> Now accepting early access requests</div>
+    <h1>Your AI trading desk, <span>without the noise.</span></h1>
+    <p class="lede">XANTHUM scans the market every morning, debates every call with itself before it reaches you, and shows its exact track record — not a promise, a proven one. No black box. No hype.</p>
+    <div class="hero-ctas">
+      <a href="#waitlist" class="btn-primary">Join the waitlist</a>
+      <a href="#how" class="btn-ghost">See how it works</a>
+    </div>
+    <div class="disclaimer-tiny">Analysis only, not financial advice.</div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="proof">
+    <div class="proof">
+      <div class="stat"><div class="num">Daily</div><div class="lbl">Automated market scan, every morning</div></div>
+      <div class="stat"><div class="num">6+</div><div class="lbl">Independent analysts per signal</div></div>
+      <div class="stat"><div class="num">Live</div><div class="lbl">Paper-traded, publicly tracked P&L</div></div>
+      <div class="stat"><div class="num">1</div><div class="lbl">Final call — no conflicting signals</div></div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="features">
+    <div class="eyebrow">What's inside</div>
+    <h2 class="sec-title">Built like a trading desk, not a chatbot</h2>
+    <p class="sec-sub">Every feature exists to answer one question honestly: should this trade actually happen, and why.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="ico">📡</div>
+        <h3>Morning Scan</h3>
+        <p>No fixed watchlist. Every session, XANTHUM rebuilds the day's candidate universe from movers, chatter, and news — then ranks it by conviction.</p>
+      </div>
+      <div class="card">
+        <div class="ico">⚖️</div>
+        <h3>Bull vs. Bear Debate</h3>
+        <p>Four independent analysts' reports get argued out by opposing Bull and Bear researchers across multiple rounds — real rebuttal, not two opinions side by side.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🔀</div>
+        <h3>Synthesis Engine</h3>
+        <p>When the chart read, the AI debate, and the technicals gauge disagree, Synthesis names the conflict explicitly instead of quietly picking a side.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🧭</div>
+        <h3>Macro Theme Tracker</h3>
+        <p>Real VIX regime, the Fed's own published FOMC calendar, and live sector rotation — mapped against what you actually hold, not a generic market overview.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📄</div>
+        <h3>Deep Dive Reports</h3>
+        <p>On demand: valuation, analyst consensus, institutional positioning, and technical structure for any ticker, synthesized into one grounded report.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🛡️</div>
+        <h3>Second Risk Review</h3>
+        <p>High-stakes, high-conviction calls get an independent second pass before they ever reach your feed — an extra check, not a rubber stamp.</p>
+      </div>
+      <div class="card">
+        <div class="ico">📊</div>
+        <h3>Paper Trade Ledger</h3>
+        <p>Every signal is tracked with real entries, stops, and targets — filterable by conviction — so you see exactly what worked and what didn't, with nothing hidden.</p>
+      </div>
+      <div class="card">
+        <div class="ico">💬</div>
+        <h3>Ask XANTHUM</h3>
+        <p>Ask about any ticker in plain English and get a grounded answer — valuation, consensus, and technical position, never fabricated.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🔔</div>
+        <h3>Telegram Alerts</h3>
+        <p>Every scan result lands straight in your Telegram — top signals, conviction scores, and entries/stops/targets, the moment they're ready.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="how">
+    <div class="eyebrow">The engine</div>
+    <h2 class="sec-title">Five roles argue it out before you see a call</h2>
+    <p class="sec-sub">Not one model guessing — a scanner, four independent analysts, a bull-vs-bear debate, and a risk manager with veto power.</p>
+    <div class="steps" style="grid-template-columns:repeat(3,1fr); row-gap:34px">
+      <div class="step">
+        <div class="n">01</div>
+        <h4>Scan the market</h4>
+        <p>Every morning: today's movers, Reddit/news chatter, and your open positions get scored on reward:risk, mention volume, and news sentiment — only the top few move forward.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h4>Four analysts, independently</h4>
+        <p>Technical (SMA 10/50/200 + RSI across 15m/1H/4H/Daily), Fundamentals (financials & valuation), News (headlines, earnings, macro risk), and Sentiment (Reddit tone) each write their own case — none sees the others' conclusion yet.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h4>Bull vs. Bear debate</h4>
+        <p>Two more roles take all four reports and argue opposite sides across multiple rounds — actually rebutting each other's points, not just stating two opinions side by side.</p>
+      </div>
+      <div class="step">
+        <div class="n">04</div>
+        <h4>Trader summarizes</h4>
+        <p>The full debate — both sides — gets condensed into one clear trade plan.</p>
+      </div>
+      <div class="step">
+        <div class="n">05</div>
+        <h4>Risk Manager decides</h4>
+        <p>The plan is checked against hard risk rules — stop loss, take profit, position sizing. It can approve, shrink, or veto the trade outright.</p>
+      </div>
+      <div class="step">
+        <div class="n">06</div>
+        <h4>Track the result</h4>
+        <p>Every call that clears is paper-traded and scored against reality — no cherry-picked wins.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="conviction">
+    <div class="eyebrow">Conviction, explained</div>
+    <h2 class="sec-title">Every score means something specific</h2>
+    <p class="sec-sub">Conviction isn't a vibe — it's a number earned by hard rules, the same ones every time.</p>
+    <div class="conv-scale">
+      <div class="conv-row">
+        <div class="conv-badge hi">8–10</div>
+        <p><strong>High conviction.</strong> Requires trend alignment across 2+ timeframes, momentum confirmation, AND the debate agreeing on direction. Nothing gets a top score on vibes alone.</p>
+      </div>
+      <div class="conv-row">
+        <div class="conv-badge mid">6–7</div>
+        <p><strong>Moderate conviction.</strong> A clean setup with real structure behind it, but missing one of the strict alignment requirements above.</p>
+      </div>
+      <div class="conv-row">
+        <div class="conv-badge lo">≤5</div>
+        <p><strong>Low conviction / capped.</strong> If the chart read and the AI debate disagree, the score is capped here automatically — disagreement is never hidden inside a misleadingly high number.</p>
+      </div>
+    </div>
+    <p class="sec-sub" style="margin-top:26px; margin-bottom:0">A minimum 1.5 reward-to-risk is required to issue a directional call at all. If the setup doesn't clear it, the answer is a straight <strong style="color:var(--txt)">NO TRADE</strong> — a skipped call is treated as a valid signal, not a missed one.</p>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="track-record">
+    <div class="eyebrow">Proven, not promised</div>
+    <h2 class="sec-title">Every call is graded against reality</h2>
+    <p class="sec-sub">No cherry-picked wins, no deleted losses — here's how the track record actually works.</p>
+    <div class="track-grid">
+      <div class="track-card">
+        <h4>📊 Nothing is deleted</h4>
+        <p>Every signal that clears the Risk Manager gets logged to the paper trade ledger with its real entry, stop, and target the moment it's issued — win, loss, or still open.</p>
+      </div>
+      <div class="track-card">
+        <h4>🎯 Filterable by conviction</h4>
+        <p>Slice results by conviction tier to see whether high-conviction calls actually outperform — the same check you'd want to run on any signal service before trusting it.</p>
+      </div>
+      <div class="track-card">
+        <h4>🔁 Self-reviewing</h4>
+        <p>An exit-review pass checks stop and target timing after the fact, and a conviction-calibration dashboard tracks whether the scoring itself is honest over time — not just the calls.</p>
+      </div>
+      <div class="track-card">
+        <h4>📈 Regime-aware</h4>
+        <p>Conviction is automatically dampened on macro-risk days (FOMC, CPI, NFP) instead of pretending every day carries the same risk.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="pricing">
+    <div class="eyebrow">Pricing</div>
+    <h2 class="sec-title">Simple plans, no hidden tiers</h2>
+    <p class="sec-sub">Start free. Upgrade for more research calls and daily scan access.</p>
+    <div class="pricing-grid">
+      <div class="plan">
+        <div class="plan-name">Free</div>
+        <div class="plan-desc">Try the engine before you commit.</div>
+        <div class="plan-price">RM0</div>
+        <div class="plan-period">forever</div>
+        <ul class="plan-features">
+          <li>2 shared scans / week</li>
+          <li>1 research call / week</li>
+          <li>Full 6-role debate on every call</li>
+          <li>Community support</li>
+        </ul>
+        <a href="#waitlist" class="plan-btn">Join waitlist</a>
+      </div>
+      <div class="plan feat">
+        <div class="plan-name">Pro</div>
+        <div class="plan-desc">Daily scan access, for active traders.</div>
+        <div class="plan-price">RM39<span>/mo</span></div>
+        <div class="plan-period">billed monthly, cancel anytime</div>
+        <ul class="plan-features">
+          <li>Daily shared scan</li>
+          <li>3 research calls / day cap</li>
+          <li>Full 6-role debate on every call</li>
+          <li>Telegram alerts</li>
+          <li>Paper trade ledger & performance history</li>
+        </ul>
+        <a href="#waitlist" class="plan-btn">Join waitlist</a>
+      </div>
+      <div class="plan">
+        <div class="plan-name">Premium</div>
+        <div class="plan-desc">High call volume, for heavy research use.</div>
+        <div class="plan-price">RM89<span>/mo</span></div>
+        <div class="plan-period">billed monthly, cancel anytime</div>
+        <ul class="plan-features">
+          <li>Daily shared scan</li>
+          <li>200 research calls / month cap</li>
+          <li>Full 6-role debate on every call</li>
+          <li>Telegram alerts</li>
+          <li>Paper trade ledger & performance history</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#waitlist" class="plan-btn">Join waitlist</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="waitlist">
+    <div class="waitlist">
+      <h2>Be first in when we open the doors</h2>
+      <p>We're onboarding in small batches so every new user gets a clean, fast desk from day one. Join the waitlist and we'll email you the moment your spot opens up.</p>
+      <form class="wl-form" onsubmit="event.preventDefault(); document.getElementById('wl-success').style.display='block'; this.style.display='none';">
+        <input type="email" placeholder="you@email.com" required>
+        <button type="submit">Join waitlist →</button>
+      </form>
+      <div id="wl-success" style="display:none; color:var(--grn); font-weight:700; font-size:14.5px; margin-top:6px;">You're on the list — we'll be in touch.</div>
+      <div class="wl-note">No spam. One email when your access opens, nothing else.</div>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <section id="faq">
+    <div class="eyebrow">FAQ</div>
+    <h2 class="sec-title">Before you ask</h2>
+    <div class="faq-item">
+      <h4>How is this different from a stock-tip Discord or newsletter?</h4>
+      <p>Every call shows its own reasoning — the bull case, the bear case, and where different read methods disagree — plus a live, unedited paper-trade track record. You see what worked and what didn't, not a highlight reel.</p>
+    </div>
+    <div class="faq-item">
+      <h4>What brokers can I connect?</h4>
+      <p>Broker sync is being rolled out based on waitlist demand — let us know which one you use when you sign up, and we'll prioritize it.</p>
+    </div>
+    <div class="faq-item">
+      <h4>Is this financial advice?</h4>
+      <p>No. XANTHUM is an analysis tool. Every signal card carries a disclaimer, and all trading decisions — including whether to act on any signal — are entirely yours.</p>
+    </div>
+  </section>
+</div>
+
+<div class="wrap">
+  <footer>
+    <div class="foot-grid">
+      <div class="foot-brand"><strong style="color:var(--txt)">XANTHUM</strong> — AI Investment Terminal</div>
+      <div class="foot-legal">
+        XANTHUM provides market analysis and research tooling only. Nothing on this site or in the product constitutes financial, investment, legal, or tax advice. Equities and options carry substantial risk of loss, including loss of principal. Past performance does not guarantee future results. Consult a licensed financial advisor before making investment decisions.
+      </div>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>

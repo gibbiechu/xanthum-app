@@ -1,0 +1,74 @@
+class Strategy(StrategyBase):
+    # Bursa pre-earnings volume-surge strategy (simplified for Moomoo Algo).
+    # Syntax taken from the Moomoo Algo manual. UNTESTED in the app: paste it,
+    # fix anything the red error counter (bottom-left) flags, then run Backtest.
+    # Run on DAILY bars. Set the trigger symbol to ONE Bursa stock.
+    # NOTE: Moomoo cannot read quarterly financials or report dates, so the
+    # financial-grade check and the "sell 3 days before report" exit are replaced
+    # by a max holding time. Our own backtest found NO proven edge for this rule.
+
+    def initialize(self):
+        declare_strategy_type(AlgoStrategyType.SECURITY)
+        self.trigger_symbols()
+        self.global_variables()
+
+    def trigger_symbols(self):
+        self.trig_symbol_1 = declare_trig_symbol()
+
+    def global_variables(self):
+        self.lots = show_variable(5, GlobalType.INT)           # lots of 100 shares
+        self.vol_mult = show_variable(2, GlobalType.INT)       # volume surge x
+        self.min_turnover = show_variable(100000, GlobalType.INT)  # min RM traded/day
+        self.max_days = show_variable(40, GlobalType.INT)      # time exit (bars)
+        self.entry_px = 0.0
+        self.stop_px = 0.0
+        self.bars_held = 0
+
+    def handle_data(self):
+        s = self.trig_symbol_1
+        qty = position_holding_qty(symbol=s)
+        px = current_price(symbol=s, price_type=THType.ALL)
+
+        if qty > 0:
+            self.bars_held = self.bars_held + 1
+            if px <= self.stop_px:
+                close_positions(symbol=s)
+                alert(content="SELL: stop hit")
+            elif px >= self.entry_px * 1.10:
+                close_positions(symbol=s)
+                alert(content="SELL: +10% target")
+            elif self.bars_held >= self.max_days:
+                close_positions(symbol=s)
+                alert(content="SELL: time exit")
+            return
+
+        # ---- entry: volume surge + green bar + liquid ----
+        vol_today = bar_volume(symbol=s, bar_type=BarType.D1, select=1, session_type=THType.ALL)
+        cl = bar_close(symbol=s, bar_type=BarType.D1, select=1, session_type=THType.ALL)
+        op = bar_open(symbol=s, bar_type=BarType.D1, select=1, session_type=THType.ALL)
+
+        total = 0.0
+        low20 = cl
+        i = 2
+        while i <= 21:
+            total = total + bar_volume(symbol=s, bar_type=BarType.D1, select=i, session_type=THType.ALL)
+            lo = bar_low(symbol=s, bar_type=BarType.D1, select=i, session_type=THType.ALL)
+            if lo < low20:
+                low20 = lo
+            i = i + 1
+        avg_vol = total / 20.0
+
+        if avg_vol <= 0:
+            return
+        liquid = (avg_vol * cl) >= self.min_turnover
+        surge = vol_today >= self.vol_mult * avg_vol
+        green = cl > op
+
+        if liquid and surge and green:
+            stop = max(low20, 0.90 * cl)
+            stop = min(stop, 0.96 * cl)
+            self.entry_px = px
+            self.stop_px = stop
+            self.bars_held = 0
+            place_market(symbol=s, qty=self.lots * 100, side=OrderSide.BUY, time_in_force=TimeInForce.DAY)
+            alert(content="BUY: volume surge")

@@ -1,0 +1,237 @@
+{
+ "generated": "2026-09-29T18:01",
+ "base_rule": {
+  "stop_mult": 3.5,
+  "target_r": 2.5,
+  "need_200": 1,
+  "need_rs": 0,
+  "no_chase": 1,
+  "shorts": 0
+ },
+ "stocks": 140,
+ "period": "2024-07-30 \u2192 2026-07-30",
+ "settings_tested": 144,
+ "base_oos": {
+  "n": 1220,
+  "win": 45.5,
+  "exp_r": 0.151,
+  "avg_ret_pct": 1.12,
+  "pf": 1.28,
+  "total_r": 184.1
+ },
+ "walkforward_oos": {
+  "n": 644,
+  "win": 39.4,
+  "exp_r": 0.177,
+  "avg_ret_pct": 1.41,
+  "pf": 1.28,
+  "total_r": 113.7
+ },
+ "folds": [
+  {
+   "period": "2024-07-30 \u2192 2025-01-28",
+   "chosen": null,
+   "test": {
+    "n": 0,
+    "exp_r": null
+   },
+   "base": {
+    "n": 423,
+    "win": 51.5,
+    "exp_r": 0.277,
+    "avg_ret_pct": 1.81,
+    "pf": 1.59,
+    "total_r": 117.3
+   }
+  },
+  {
+   "period": "2025-01-28 \u2192 2025-07-30",
+   "chosen": {
+    "market": 0,
+    "rs_top": 30,
+    "volume": 1,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "none"
+   },
+   "test": {
+    "n": 138,
+    "win": 39.1,
+    "exp_r": 0.203,
+    "avg_ret_pct": 1.98,
+    "pf": 1.32,
+    "total_r": 28.1
+   },
+   "base": {
+    "n": 354,
+    "win": 47.2,
+    "exp_r": 0.159,
+    "avg_ret_pct": 1.41,
+    "pf": 1.3,
+    "total_r": 56.2
+   }
+  },
+  {
+   "period": "2025-07-30 \u2192 2026-01-28",
+   "chosen": {
+    "market": 1,
+    "rs_top": 30,
+    "volume": 1,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "none"
+   },
+   "test": {
+    "n": 206,
+    "win": 40.8,
+    "exp_r": 0.21,
+    "avg_ret_pct": 1.39,
+    "pf": 1.34,
+    "total_r": 43.3
+   },
+   "base": {
+    "n": 479,
+    "win": 47.6,
+    "exp_r": 0.182,
+    "avg_ret_pct": 1.17,
+    "pf": 1.36,
+    "total_r": 87.2
+   }
+  },
+  {
+   "period": "2026-01-28 \u2192 2026-07-30",
+   "chosen": {
+    "market": 0,
+    "rs_top": 50,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "rs"
+   },
+   "test": {
+    "n": 300,
+    "win": 38.7,
+    "exp_r": 0.141,
+    "avg_ret_pct": 1.16,
+    "pf": 1.22,
+    "total_r": 42.3
+   },
+   "base": {
+    "n": 387,
+    "win": 41.3,
+    "exp_r": 0.105,
+    "avg_ret_pct": 0.8,
+    "pf": 1.19,
+    "total_r": 40.6
+   }
+  }
+ ],
+ "top": [
+  {
+   "params": {
+    "market": 0,
+    "rs_top": 50,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "rs"
+   },
+   "n": 1191,
+   "win": 43.2,
+   "exp_r": 0.271,
+   "avg_ret_pct": 1.93,
+   "pf": 1.47,
+   "total_r": 323.1
+  },
+  {
+   "params": {
+    "market": 0,
+    "rs_top": 50,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "none"
+   },
+   "n": 1192,
+   "win": 42.8,
+   "exp_r": 0.262,
+   "avg_ret_pct": 1.86,
+   "pf": 1.45,
+   "total_r": 312.0
+  },
+  {
+   "params": {
+    "market": 1,
+    "rs_top": 50,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "rs"
+   },
+   "n": 1159,
+   "win": 42.9,
+   "exp_r": 0.261,
+   "avg_ret_pct": 1.8,
+   "pf": 1.45,
+   "total_r": 302.3
+  },
+  {
+   "params": {
+    "market": 0,
+    "rs_top": 0,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "rs"
+   },
+   "n": 1344,
+   "win": 42.9,
+   "exp_r": 0.26,
+   "avg_ret_pct": 1.87,
+   "pf": 1.44,
+   "total_r": 348.9
+  },
+  {
+   "params": {
+    "market": 0,
+    "rs_top": 0,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "none"
+   },
+   "n": 1341,
+   "win": 42.7,
+   "exp_r": 0.253,
+   "avg_ret_pct": 1.82,
+   "pf": 1.43,
+   "total_r": 339.5
+  },
+  {
+   "params": {
+    "market": 1,
+    "rs_top": 50,
+    "volume": 0,
+    "exit": "fixed",
+    "hold": 40,
+    "rank": "none"
+   },
+   "n": 1158,
+   "win": 42.4,
+   "exp_r": 0.249,
+   "avg_ret_pct": 1.73,
+   "pf": 1.42,
+   "total_r": 288.3
+  }
+ ],
+ "base_full": {
+  "n": 1643,
+  "win": 47.0,
+  "exp_r": 0.183,
+  "avg_ret_pct": 1.3,
+  "pf": 1.35,
+  "total_r": 301.4
+ },
+ "spy_buy_hold_pct": 37.8,
+ "method": "max 5 new trades/day, one per stock \u00b7 next-open fill \u00b7 stop wins ties \u00b7 0.10% cost \u00b7 4 half-year walk-forward folds \u00b7 today's stock list (survivorship bias)"
+}

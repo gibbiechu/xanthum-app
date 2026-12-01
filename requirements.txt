@@ -1,0 +1,41 @@
+# Unpinned — hermes-agent 0.19.0 requires requests==2.33.0 exactly, so this
+# is left open for pip to resolve rather than forcing a conflict.
+requests
+beautifulsoup4>=4.15.0
+websockets>=15,<16  # Bursa Watch live quote stream client
+
+# --- Data layer: OpenBB Platform (replaces direct yfinance calls) ---
+# Free tier routes through OpenBB's own "yfinance" provider plugin, so
+# yfinance is still installed transitively — you don't need it listed
+# here directly, openbb pulls it in. See openbb_bridge.py.
+openbb>=4.0.0
+
+# --- Orchestration layer: Hermes Agent (batch scan runner + live macro/news
+# triage). Requires OPENROUTER_API_KEY or ANTHROPIC_API_KEY in .env.
+# See hermes_bridge.py. Everything degrades gracefully without it.
+#
+# NOT pip-installable from this file — hermes-agent's build backend refuses
+# to build a normal wheel/sdist (its maintainers only support their shell
+# installer, Docker, Nix, or an editable install from a cloned repo). Set it
+# up separately, once, with:
+#
+#   git clone https://github.com/NousResearch/hermes-agent.git vendor/HermesAgent
+#   pip install -e vendor/HermesAgent
+#
+# (setup.sh does this for you.) Everything else in this file installs fine
+# through the normal `pip install -r requirements-stocks.txt` path.
+
+# Optional: MooMoo read-only account sync (positions/balance only — no order
+# placement anywhere in this project). Skip this line if you don't use it;
+# everything else degrades gracefully without it.
+moomoo-api>=10.6.6608
+
+# --- Added after the file was first written (all imported by the code) ---
+pandas
+numpy
+cryptography       # web-push (VAPID / RFC 8291) in notify_hub.py
+curl_cffi          # browser-impersonating HTTP for press wires / Yahoo
+reportlab          # Telegram + app PDFs (tg_file.py, report_pdf.py)
+lxml
+scikit-learn       # research/combined_model_20261105.py only
+# TradingAgents is vendored (vendor/TradingAgents): pip install -e vendor/TradingAgents
